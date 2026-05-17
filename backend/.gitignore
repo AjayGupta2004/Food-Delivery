@@ -1,0 +1,9 @@
+# Environment variables (contains sensitive credentials — never commit)
+.env
+
+# Node modules
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
